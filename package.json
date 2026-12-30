@@ -41,7 +41,7 @@
 		"url": "https://github.com/greatpate/spacey-capitalise.git"
 	},
 	"overrides": {
-		"minimatch": "^11.0.4",
+		"minimatch": "^11.0.31",
 		"glob": "^14.0.3"
 	}
 }
